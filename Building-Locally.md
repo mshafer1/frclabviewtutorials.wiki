@@ -13,7 +13,7 @@ Install Jekyll using Ruby for Windows
   * Check that it worked `jekyll -v`
 
 # Build
-`jekyll build -d ./_site`
+`jekyll build -d .\_site`
 
 # Checking Output
 Output is generated under _site folder - open _site/index.html to preview
