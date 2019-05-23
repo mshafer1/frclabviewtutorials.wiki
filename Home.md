@@ -1,3 +1,4 @@
-Welcome to the frclabviewtutorials wiki!
+Welcome to the frclabviewtutorials.com wiki!
 
-See table of contents for help navigating.
+# Popular Links:
+* [How to build localy](https://github.com/mshafer1/frclabviewtutorials/wiki/Building-Locally)
