@@ -16,5 +16,11 @@ Install Jekyll using Ruby for Windows
 * `CD {project dir}`
 * `jekyll build`
 
+# Previewing
+
+You may need to configure a local web server to view the output.
+* One option (if on Windows) is to enable IIS and point a site at the output directory [HTG Documentation](https://www.howtogeek.com/112455/how-to-install-iis-8-on-windows-8/)
+
+
 # Checking Output
 Output is generated under _site folder - open _site/index.html to preview
