@@ -20,7 +20,7 @@ Install Jekyll using Ruby for Windows
 
 You may need to configure a local web server to view the output.
 * Easiest option:
-  `jekyll serve` tells Jekyll to serve up the built site on a local port
+  `bundle exec jekyll serve` tells Jekyll to serve up the built site on a local port
 * Another option (if on Windows) is to enable IIS and point a site at the output directory <a href="https://www.howtogeek.com/112455/how-to-install-iis-8-on-windows-8/" target="_blank">HTG Documentation</a>
 * Another is to use a temporary Python server using Flask module
   * Download <a href="https://techit.mandmshafer.com/Blog/flaskFiles/quick_flask.py" download>quick_flask.py</a>
