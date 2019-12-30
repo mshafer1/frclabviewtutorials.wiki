@@ -14,7 +14,7 @@ Install Jekyll using Ruby for Windows
 
 # Build
 * `CD {project dir}`
-* `jekyll build`
+* `bundle exec jekyll build`
 
 # Previewing
 
