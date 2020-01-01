@@ -7,13 +7,15 @@ Install Jekyll using Ruby for Windows
 * ## Install Ruby for Windows
   * Install Ruby 6.4 or newer <a href="https://rubyinstaller.org/" target="_blank">
   * Update Ruby Gems `gem update`
-  
-* ## Install Jekyll
-  * Use Ruby Gem installer: `gem install jekyll bundler`
-  * Check that it worked `jekyll -v`
+
+* ## Install Bundler and then Jekyll along with other dependencies
+  * Use Ruby Gem installer: `gem install bundler`
+  * `cd {project dir}`
+  * Install Jekyll and other dependencies `bundle install`
+  * Check that it worked `bundle exec jekyll -v`
 
 # Build
-* `CD {project dir}`
+* `cd {project dir}`
 * `bundle exec jekyll build`
 
 # Previewing
